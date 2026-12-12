@@ -138,48 +138,35 @@ TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
 ---
 
 
-
-## 🚀 Projets techniques
-
-<a href="https://github.com/lbarrillet/linux-infrastructure">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=linux-infrastructure&theme=github_dark&border_radius=8" />
-</a>
-
-<a href="https://github.com/lbarrillet/system-hardening">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=system-hardening&theme=github_dark&border_radius=8" />
-</a>
-
-<a href="https://github.com/lbarrillet/tls-certificate-management">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=tls-certificate-management&theme=github_dark&border_radius=8" />
-</a>
-
-<a href="https://github.com/lbarrillet/backup-management">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=backup-management&theme=github_dark&border_radius=8" />
-</a>
-
-<a href="https://github.com/lbarrillet/tips-and-training">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=tips-and-training&theme=github_dark&border_radius=8" />
-</a>
-
-
----
-
 ## 🎓 Formation
 
-- **Licence Informatique générale** — CNAM Grenoble (2022 – 2023)
-- **BTS SIO SISR** — ESIEE-IT (2020 – 2022)
+1. **Licence Informatique générale — CNAM Grenoble**
+
+   > *2022 – 2023 | Alternance*
+
+2. **BTS SIO SISR — ESIEE-IT**
+
+   > *2020 – 2022 | Alternance*
+   >
+   > Services informatiques aux organisations —
+   > Solutions d'infrastructure, systèmes et réseaux.
 
 ---
+
+
 
 ## 🌱 Centres d'intérêt techniques
 
-- Souveraineté numérique et logiciels libres
-- Architecture des infrastructures on-premise
-- Infrastructure as Code et industrialisation
-- DevOps, SRE et GitOps
-- Cybersécurité des infrastructures
-- Haute disponibilité et résilience
-- Self-hosting et Homelab
+![Souveraineté numérique et logiciels libres](https://img.shields.io/badge/Souverainet%C3%A9_num%C3%A9rique_et_logiciels_libres-30363D?style=flat-square)
+![Architecture des infrastructures on-premise](https://img.shields.io/badge/Architecture_des_infrastructures_on--premise-30363D?style=flat-square)
+![Infrastructure as Code et industrialisation](https://img.shields.io/badge/Infrastructure_as_Code_et_industrialisation-30363D?style=flat-square)
+![DevOps, SRE et GitOps](https://img.shields.io/badge/DevOps%2C_SRE_et_GitOps-30363D?style=flat-square)
+![Cybersécurité des infrastructures](https://img.shields.io/badge/Cybers%C3%A9curit%C3%A9_des_infrastructures-30363D?style=flat-square)
+![Haute disponibilité et résilience](https://img.shields.io/badge/Haute_disponibilit%C3%A9_et_r%C3%A9silience-30363D?style=flat-square)
+![Self-hosting et Homelab](https://img.shields.io/badge/Self--hosting_et_Homelab-30363D?style=flat-square)
+
+---
+
 
 ---
 
@@ -190,4 +177,3 @@ TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
 
 ---
 
-*Concevoir · Industrialiser · Automatiser · Sécuriser*
