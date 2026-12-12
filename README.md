@@ -136,32 +136,25 @@ TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
 
 ## 🚀 Projets techniques
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📁 Infrastructure Linux</h3>
-      <p>Industrialisation du déploiement et de la configuration des serveurs.</p>
-      <sub>Ansible · Debian</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📁 Gestion des certificats</h3>
-      <p>Automatisation du cycle de vie des certificats TLS.</p>
-      <sub>PKI · ACME · Bash</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📁 Infrastructure virtualisée</h3>
-      <p>Provisionnement et automatisation des environnements virtualisés.</p>
-      <sub>VMware · Terraform</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📁 Sécurisation des infrastructures</h3>
-      <p>Durcissement des systèmes et gestion des identités.</p>
-      <sub>Linux · IAM · Lynis</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/lbarrillet/linux-infrastructure">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=linux-infrastructure&theme=github_dark&border_radius=8" />
+</a>
+
+<a href="https://github.com/lbarrillet/system-hardening">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=system-hardening&theme=github_dark&border_radius=8" />
+</a>
+
+<a href="https://github.com/lbarrillet/tls-certificate-management">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=tls-certificate-management&theme=github_dark&border_radius=8" />
+</a>
+
+<a href="https://github.com/lbarrillet/backup-management">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=backup-management&theme=github_dark&border_radius=8" />
+</a>
+
+<a href="https://github.com/lbarrillet/tips-and-training">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=lbarrillet&repo=tips-and-training&theme=github_dark&border_radius=8" />
+</a>
 
 
 ---
