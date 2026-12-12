@@ -103,35 +103,40 @@ TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
 
 ---
 
+
 ## 💼 Parcours professionnel
 
-### Ingénieur Systèmes — École normale supérieure de Paris
-*Depuis juillet 2024*
+1. **Ingénieur Systèmes — École normale supérieure de Paris**
 
-- Administration et maintien en condition opérationnelle des infrastructures.
-- Industrialisation, provisionnement et gestion de configuration.
-- Administration et sécurisation des architectures web et mail.
-- Gestion des certificats et des autorités de certification.
-- Virtualisation, migration de services et durcissement Linux.
-- Supervision, sauvegarde et exploitation des infrastructures physiques.
-- Support N2/N3 et gestion des incidents.
+   > *Depuis juillet 2024*
+   >
+   > - Administration et maintien en condition opérationnelle des infrastructures.
+   > - Industrialisation, provisionnement et gestion de configuration.
+   > - Administration et sécurisation des architectures web et mail.
+   > - Gestion des certificats et des autorités de certification.
+   > - Virtualisation, migration de services et durcissement Linux.
+   > - Supervision, sauvegarde et exploitation des infrastructures physiques.
+   > - Support N2/N3 et gestion des incidents.
 
-### DevOps — Ivès
-*2022 – 2023 | Alternance*
+2. **DevOps — Ivès**
 
-- Automatisation des déploiements avec Ansible.
-- Développement de playbooks, rôles et scripts Bash/Python.
-- Virtualisation et conteneurisation : Proxmox, LXC, OpenVZ.
-- Gestion des incidents et exploitation des environnements.
+   > *2022 – 2023 | Alternance*
+   >
+   > - Automatisation des déploiements avec Ansible.
+   > - Développement de playbooks, rôles et scripts Bash/Python.
+   > - Virtualisation et conteneurisation : Proxmox, LXC, OpenVZ.
+   > - Gestion des incidents et exploitation des environnements.
 
-### Technicien Systèmes & Réseaux — Titrafilm
-*2020 – 2022 | Alternance*
+3. **Technicien Systèmes & Réseaux — Titrafilm**
 
-- Administration système et gestion des comptes utilisateurs.
-- Intervention sur les infrastructures réseau.
-- Support informatique et gestion du parc.
+   > *2020 – 2022 | Alternance*
+   >
+   > - Administration système et gestion des comptes utilisateurs.
+   > - Intervention sur les infrastructures réseau.
+   > - Support informatique et gestion du parc.
 
 ---
+
 
 
 ## 🚀 Projets techniques
