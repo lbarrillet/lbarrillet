@@ -99,7 +99,17 @@ fiables, résilientes et pérennes.
 
 ### Réseaux & Protocoles
 
-TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-0078D4?style=for-the-badge)
+![DHCP](https://img.shields.io/badge/DHCP-2563EB?style=for-the-badge)
+![SSH](https://img.shields.io/badge/SSH-333333?style=for-the-badge)
+![TLS](https://img.shields.io/badge/TLS-16A34A?style=for-the-badge)
+![HTTPS](https://img.shields.io/badge/HTTPS-16A34A?style=for-the-badge)
+![SMTP](https://img.shields.io/badge/SMTP-475569?style=for-the-badge)
+![IMAP](https://img.shields.io/badge/IMAP-475569?style=for-the-badge)
+![SNMP](https://img.shields.io/badge/SNMP-7C3AED?style=for-the-badge)
+![SFTP](https://img.shields.io/badge/SFTP-333333?style=for-the-badge)
+
 
 ---
 
