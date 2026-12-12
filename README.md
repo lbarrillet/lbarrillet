@@ -133,21 +133,36 @@ TCP/IP · DNS · DHCP · SSH · TLS · HTTPS · SMTP · IMAP · SNMP · SFTP
 
 ---
 
-## 🚀 Axes de projets techniques
 
-Ce portfolio a vocation à regrouper mes expérimentations,
-mes projets personnels et mes travaux techniques publiables
-autour des infrastructures informatiques.
+## 🚀 Projets techniques
 
-| Projet | Description | Technologies |
-|---|---|---|
-| Infrastructure Linux | Industrialisation des serveurs Linux | Ansible, Debian |
-| Gestion des certificats | Automatisation du cycle de vie des certificats TLS | PKI, ACME, Certbot |
-| Infrastructure virtualisée | Provisionnement et automatisation | VMware, Terraform |
-| Gestion des identités | Centralisation des identités et authentifications | FreeIPA, LDAP, Keycloak |
-| Sécurisation Linux | Durcissement et audit des systèmes | Linux, Ansible, Lynis |
-| Supervision | Supervision et observabilité des infrastructures | Prometheus, Grafana |
-| Sauvegarde | Gestion et automatisation des sauvegardes | Bareos, Linux |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📁 Infrastructure Linux</h3>
+      <p>Industrialisation du déploiement et de la configuration des serveurs.</p>
+      <sub>Ansible · Debian</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📁 Gestion des certificats</h3>
+      <p>Automatisation du cycle de vie des certificats TLS.</p>
+      <sub>PKI · ACME · Bash</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📁 Infrastructure virtualisée</h3>
+      <p>Provisionnement et automatisation des environnements virtualisés.</p>
+      <sub>VMware · Terraform</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📁 Sécurisation des infrastructures</h3>
+      <p>Durcissement des systèmes et gestion des identités.</p>
+      <sub>Linux · IAM · Lynis</sub>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
